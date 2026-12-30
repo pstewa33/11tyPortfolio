@@ -2,6 +2,10 @@ body {
   background-color: #F7F7F2;
 }
 
+.main-content {
+  padding: 0 var(--space-lg);
+}
+
 .case-study-pills {
   display: flex;
   flex-wrap: wrap;
@@ -31,7 +35,19 @@ body {
   -moz-column-gap: 48px;
        column-gap: 48px;
   align-items: end;
-  padding: 0 33px;
+  margin-bottom: var(--space-lg);
+}
+.case-study-introduction aside {
+  padding: var(--space-sm);
+  border-left: 1px solid #d8d8d2;
+}
+.case-study-introduction .subtitle {
+  grid-column: 1;
+  max-width: 680px;
+  margin: 24px 0 0;
+  font-size: 18px;
+  line-height: 1.6;
+  color: #555;
 }
 
 .case-study-title {
@@ -40,4 +56,11 @@ body {
   font-size: clamp(2.6rem, 5.4vw, 5.5rem);
   line-height: 0.99;
   margin-bottom: 20px;
+}
+
+.comparison-panel {
+  background-color: #293aaa;
+  color: #fff;
+  padding: var(--space-lg);
+  margin-bottom: var(--space-sm);
 }/*# sourceMappingURL=globalChange.css.map */

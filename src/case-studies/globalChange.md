@@ -19,22 +19,34 @@ subtitle: Created a deployable, high-fidelity prototype using reusable component
 <div class="case-study-introduction">
   <div class="intro-left">
     <h1 class="case-study-title">{{title}}</h1>
-    <p>
+    <p class="subtitle">
       Moving stakeholder conversations from “What might this look like?” to “Does this experience work?”
     </p>
   </div>
   <aside class="project-name">
-    <p>The Project</p>
+    <p class="allCaps font-medium" style="color: #565952;">The Project</p>
     <div>
-      <span class="bold">Global Change</span><span>2022</span>
+      <span class="bold">Global Change</span><span> 2022</span>
     </div>
   </aside>
 </div>
 
-<div class="case-study-feature-image">
-  <img src="" alt="Visual: Original homepage beside the prototype redesign"/>
-  <caption><span class="bold">Fig. 01 / Illustrative wireframes, not original screenshots.</span> On the original homepage, navigation, content hierarchy, and key user pathways competed for attention. The prototype used reusable USWDS-based components and a clearer hierarchy to make content easier to find.
-</div>
+<figure class="comparison">
+  <div class="comparison-panel">
+    <div>
+      <p class="label"><span>01</span> Original homepage</p>
+      <div class="browser"><svg><!-- wireframe --></svg></div>
+    </div>
+    <div>
+      <p class="label"><span>02</span> Prototype redesign</p>
+      <div class="browser"><svg><!-- wireframe --></svg></div>
+    </div>
+  </div>
+  <figcaption>
+    <strong>Fig. 01 / Illustrative wireframes, not original screenshots.</strong>
+    On the original homepage, navigation, content hierarchy, and key user pathways competed for attention. The prototype used reusable USWDS-based components and a clearer hierarchy to make content easier to find.
+  </figcaption>
+</figure>
 
 <div class="project-details">
   <div class="project">

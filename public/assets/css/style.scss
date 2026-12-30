@@ -76,6 +76,22 @@ h1, h2{
     margin-top: var(--grid-gap-md);
 }
 
+// Font Styles
+
+.allCaps{
+  text-transform: uppercase;
+}
+
+.font-medium{
+  font-weight: 600;
+}
+
+.bold{
+  font-weight: 700;
+}
+
+// Other
+
 .contact-section{
   text-align: center;
   margin-top: var(--space-lg);
