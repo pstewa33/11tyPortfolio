@@ -12,19 +12,23 @@ subtitle: Created a deployable, high-fidelity prototype using reusable component
 ---
 
 <div class="case-study-pills">
-  <span>Case Study 02</span>
-  <span>{{category}}</span>
+  <span class="primary-pill">Case Study 02</span>
+  <span class="secondary-pill">{{category}}</span>
 </div>
 
 <div class="case-study-introduction">
-  <h1>{{title}}</h1>
-  <p>Moving stakeholder conversations from “What might this look like?” to “Does this experience work?”</p>
-  <div class="project-name">
+  <div class="intro-left">
+    <h1 class="case-study-title">{{title}}</h1>
+    <p>
+      Moving stakeholder conversations from “What might this look like?” to “Does this experience work?”
+    </p>
+  </div>
+  <aside class="project-name">
     <p>The Project</p>
     <div>
       <span class="bold">Global Change</span><span>2022</span>
     </div>
-  <div>
+  </aside>
 </div>
 
 <div class="case-study-feature-image">
@@ -56,7 +60,7 @@ subtitle: Created a deployable, high-fidelity prototype using reusable component
 </div>
 
 <section class="overview-section case-study-section">
-  <span class="section-pill">01 / Overview</span>
+  <span id="overview" class="section-pill">01 / Overview</span>
   <h2> A working prototype for a content-heavy site.</h2>
   <p>
     The Global Change Research Program needed to redesign its content-heavy website to align with the U.S. Web Design System (USWDS) and improve structure, accessibility and usability. I helped create a functional, multi-page prototype so stakeholders could try real navigation, content and interactions before development began.
@@ -64,7 +68,7 @@ subtitle: Created a deployable, high-fidelity prototype using reusable component
 </section>
 
 <section class="role-section case-study-section">
-  <span class="section-pill">02 / My Role</span>
+  <span id="My Role" class="section-pill">02 / My Role</span>
   <h2>What I owned and where I partnered.</h2>
   <p>
     I created the HTML layouts and partnered with a web developer, who applied the CSS. A lead designer shaped our approach and assisted with coding.
@@ -90,7 +94,7 @@ subtitle: Created a deployable, high-fidelity prototype using reusable component
 </section>
 
 <section class="challenge-section case-study-section">
-  <span class="section-pill">03 / The Challenge</span>
+  <span id="challenge" class="section-pill">03 / The Challenge</span>
   <h2>Static mockups left too much to imagine<h2>
   <p>
     Static mockups made it hard to judge how navigation, hierarchy, responsive layouts and CMS content would work together. Stakeholders had to imagine the experience, and problems often surfaced late.
@@ -98,7 +102,7 @@ subtitle: Created a deployable, high-fidelity prototype using reusable component
 </section>
 
 <section class="context-section case-study-section">
-  <span class="section-pill">04 / Background & Context</span>
+  <span id="context" class="section-pill">04 / Background & Context</span>
   <h2>The constraints that shaped the work.</h2>
   <div class="context-box">
     <h3>Stakeholder epectations</h3>
@@ -119,7 +123,7 @@ subtitle: Created a deployable, high-fidelity prototype using reusable component
 </section>
 
 <section class="solution-section case-study-section">
-  <span class="section-pill">05 / Solution</span>
+  <span id="solution" class="section-pill">05 / Solution</span>
   <h2>A multi-page, CMS-driven prototype</h2>
   <p>
     We created a multi-page prototype that brought the design system, content model and user experience together in a production-like environment. Jekyll generated pages from Contentful content, so the team could evaluate layouts with realistic copy.
@@ -146,7 +150,7 @@ subtitle: Created a deployable, high-fidelity prototype using reusable component
 </section>
 
 <section class="process-section case-study-section">
-  <span class="section-pill">06 / Process</span>
+  <span id="process" class="section-pill">06 / Process</span>
   <h2>Four decisions that shaped the prototype.</h2>
   <div class="process-grid">
     <div class="process-box">
@@ -201,7 +205,7 @@ subtitle: Created a deployable, high-fidelity prototype using reusable component
 </section>
 
 <section class="impact-section case-study-section">
-  <span class="section-pill">07 / Impact</span>
+  <span id="impact" class="section-pill">07 / Impact</span>
   <h2> Tested before development.</h2>
   <ul>
     <li>Navigation and information architecture were validated before implementation.</li>
@@ -213,7 +217,7 @@ subtitle: Created a deployable, high-fidelity prototype using reusable component
 </section>
 
 <section class="reflection-section case-study-section">
-  <span class="section-pill">08 / Reflection</span>
+  <span id="reflection" class="section-pill">08 / Reflection</span>
   <h2> Content structure comes first.</h2>
   <p>
     Involving content strategy early was one of the most valuable lessons. Understanding content structure before finalizing templates reduced rework and created a stronger foundation for the CMS.

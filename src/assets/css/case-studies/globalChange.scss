@@ -1,0 +1,45 @@
+body{
+    background-color: #F7F7F2;
+}
+
+.case-study-pills{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 20px;
+    
+    span{
+        padding: 5px 10px;
+        border-radius: 20px;
+        font-size: 14px;
+        text-transform: uppercase;
+        font-weight:600;
+        font-family: 'montserrat', sans-serif;
+    }
+
+    .primary-pill{
+        background-color: #ffffff;
+        color: #293aaa;
+    }
+
+    .secondary-pill{
+        background-color: none;
+        color: black;
+    }
+}
+
+.case-study-introduction{
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 245px;
+    column-gap: 48px;
+    align-items: end;
+    padding: 0 33px;
+}
+
+.case-study-title{
+    font-family: 'montserrat', sans-serif;
+    font-weight: 700;
+    font-size: clamp(2.6rem, 5.4vw, 5.5rem);
+    line-height: .99;
+    margin-bottom: 20px;
+}

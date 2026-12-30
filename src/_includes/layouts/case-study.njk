@@ -17,7 +17,7 @@
    Generate Table of Contents
 ========================= #}
 {% set headings = [] %}
-{% set headingRegex = '<h2[^>]*id="([^"]+)"[^>]*>(.*?)</h2>' %}
+{% set headingRegex = '<span[^>]*id="([^"]+)"[^>]*>(.*?)</span>' %}
 
 {% for match in content | regexFindAll(headingRegex) %}
   {% set _ = headings.push({
