@@ -7,6 +7,7 @@
 ========================= #}
 {% block styles %}
   <link rel="stylesheet" href="/assets/css/case-studies.css">
+  <link rel="stylesheet" href="/assets/css/case-studies/globalChange.css">
   <link rel="stylesheet" href="/assets/css/patterns/block.css">
   <link rel="stylesheet" href="/assets/css/patterns/sidebar.css">
   <link rel="stylesheet" href="/assets/css/patterns/hero.css">
@@ -52,19 +53,23 @@
   {# Main Article #}
   <article class="main-content">
     {{ content | safe }}
-
-    {# Footer CTA #}
-    <footer class="outro">
-      {% if showOutro | default(true) %}
-        <p>Want to discuss this project or collaborate?</p>
-        <div class="outro-buttons">
-          <a href="mailto:{{ site.email }}" class="btn-secondary">Get in touch</a>
-          <a href="/contact" class="btn-outline">Visit my contact page</a>
-        </div>
-      {% endif %}
-    </footer>
   </article>
 
+  {# Project Index #}
+  <footer class="case-study-footer">
+    <p class="project-index">Project Index</p>
+    <h2>Case studies</h2>
+    <div class="case-study-index">
+      <div class="case-study-index-box">
+        <p>Current Study / {{category}}</p>
+        <h3>{{project}}</p>
+      </div>
+      <div class="case-study-index-box">
+        <p>Read Next / {{next}}</p>
+        <h3>{{nextProject}}</p>
+      </div>
+    </div>
+  </footer>
 </div>
 
 {% endblock %}

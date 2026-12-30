@@ -699,39 +699,4 @@ body.lightbox-open {
   border-radius: 16px;
   box-shadow: var(--shadow-sm);
   margin-bottom: var(--space-md);
-}
-
-.outro {
-  background-color: #2563eb;
-  color: white;
-  padding: var(--space-lg);
-  text-align: center;
-}
-.outro .btn-secondary {
-  background: white;
-  color: #2563eb;
-  padding: var(--space-sm) var(--space-md);
-  border-radius: 9999px;
-  font-size: 0.875rem;
-  font-weight: 600;
-  margin-top: var(--space-md);
-  display: inline-block;
-  text-decoration: none;
-}
-.outro .btn-outline {
-  background: transparent;
-  color: white;
-  padding: var(--space-sm) var(--space-md);
-  border-radius: 9999px;
-  font-size: 0.875rem;
-  font-weight: 600;
-  margin-top: var(--space-md);
-  display: inline-block;
-  text-decoration: none;
-  border: 2px solid white;
-}
-.outro .btn-outline:hover {
-  background: white;
-  color: #2563eb;
-  cursor: pointer;
 }/*# sourceMappingURL=case-studies.css.map */
