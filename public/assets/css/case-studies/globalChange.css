@@ -1,3 +1,4 @@
+@charset "UTF-8";
 body {
   background-color: #F7F7F2;
 }
@@ -35,7 +36,6 @@ body {
   -moz-column-gap: 48px;
        column-gap: 48px;
   align-items: end;
-  margin-bottom: var(--space-lg);
 }
 .case-study-introduction aside {
   padding: var(--space-sm);
@@ -55,12 +55,80 @@ body {
   font-weight: 700;
   font-size: clamp(2.6rem, 5.4vw, 5.5rem);
   line-height: 0.99;
-  margin-bottom: 20px;
+}
+
+.comparison {
+  max-width: 1160px;
+  padding: 36px auto 0;
 }
 
 .comparison-panel {
-  background-color: #293aaa;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 40px;
+  padding: 32px 64px;
+  background-color: #293bd1;
   color: #fff;
-  padding: var(--space-lg);
-  margin-bottom: var(--space-sm);
+  border-radius: 4px;
+}
+
+.label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0 0 12px;
+  color: #fff;
+  font: 500 14px "DM Mono", monospace;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.label span {
+  padding: 4px 8px;
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  border-radius: 999px; /* pill shape */
+  font-size: 12px;
+}
+
+.browser {
+  overflow: hidden; /* clips contents to rounded corners */
+  background: #fff;
+  border-radius: 6px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.2);
+}
+
+/* gray title bar with three dots */
+.browser::before {
+  content: "•••";
+  display: block;
+  padding: 0 12px;
+  background: #e2e4ef;
+  color: #687291;
+  font-size: 22px;
+  line-height: 28px;
+}
+
+.browser img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 496/238; /* matches the wireframe area below the bar */
+  -o-object-fit: cover;
+     object-fit: cover; /* fills the frame without stretching */
+  -o-object-position: top;
+     object-position: top; /* keeps the header and navigation visible */
+}
+
+figcaption {
+  max-width: 900px;
+  margin-top: 14px;
+  color: #555;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+@media (max-width: 800px) {
+  .comparison-panel {
+    grid-template-columns: 1fr;
+    padding: 24px;
+  }
 }/*# sourceMappingURL=globalChange.css.map */

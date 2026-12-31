@@ -35,11 +35,15 @@ subtitle: Created a deployable, high-fidelity prototype using reusable component
   <div class="comparison-panel">
     <div>
       <p class="label"><span>01</span> Original homepage</p>
-      <div class="browser"><svg><!-- wireframe --></svg></div>
+      <div class="browser">
+        <img src="/assets/images/globalChange/gc-2020.png" alt="Original Global Change homepage">
+      </div>
     </div>
     <div>
       <p class="label"><span>02</span> Prototype redesign</p>
-      <div class="browser"><svg><!-- wireframe --></svg></div>
+      <div class="browser">
+        <img src="/assets/images/globalChange/gc-home.png" alt="Redesigned Global Change homepage">
+      </div>
     </div>
   </div>
   <figcaption>
